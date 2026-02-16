@@ -9,7 +9,7 @@ app.get("/", (req, res) => res.send("بوت شغال 24/7"));
 app.listen(3000);
 
 // ===== الإعدادات =====
-const TOKEN = "MTQ2MTUyMjY1NDU0NzkzNTI3Mw.Gv6TaQ.H7r3EgmoVTzJ79w2E-BvRD6qd2ORMWKDpCagSI"; // ضع توكن البوت هنا
+const TOKEN = ""; // ضع توكن البوت هنا
 let prefix = "!";
 let الحماية_مفعلة = false;
 
@@ -249,4 +249,4 @@ process.on("unhandledRejection",console.error);
 process.on("uncaughtException",console.error);
 
 // ===== تسجيل دخول =====
-client.login(TOKEN); MTQ2MTUyMjY1NDU0NzkzNTI3Mw.Gv6TaQ.H7r3EgmoVTzJ79w2E-BvRD6qd2ORMWKDpCagSI
+client.login(TOKEN);
